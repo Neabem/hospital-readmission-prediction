@@ -19,6 +19,12 @@ Patients discharged prematurely or without adequate stabilization often suffer r
 
 ---
 
+## 📊 Clinical Machine Learning Diagnostic Cockpit
+
+![Hospital Readmission Clinical ML Cockpit](hospital_readmission_cockpit.png)
+
+---
+
 ## 📊 End-to-End Pipeline Architecture
 
 ```
